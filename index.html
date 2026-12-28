@@ -49,7 +49,15 @@
       gap: clamp(1.5rem, 5vw, 4rem);
       padding-block: clamp(2.5rem, 6vw, 4.5rem);
     }
-    .portrait { display: block; width: 100%; height: auto; border-radius: .6rem; }
+    .portrait {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 1;
+      object-fit: cover;
+      object-position: center bottom;
+      border-radius: 50%;
+    }
     .intro p {
       max-width: 34rem;
       font: clamp(1.2rem, 2.4vw, 1.65rem)/1.5 Georgia, serif;
@@ -116,7 +124,7 @@
       <div class="intro">
         <img class="portrait" src="assets/portrait.jpg" width="1957" height="2048" alt="Portrait of Florian Burger">
         <div>
-          <p>I want my work to help end animal exploitation, and right now most of that work is about changing what large kitchens serve. This is a record of what I’ve tried, what we’ve achieved together and where I’ve changed my mind.</p>
+          <p>I want to help end animal exploitation. I’m starting with what university kitchens serve. Here’s what I’ve tried, what we’ve achieved, and where I’ve changed my mind.</p>
           <ul class="social-profiles" aria-label="Social profiles">
             <li><span class="profile pending" title="YouTube link pending"><img src="assets/icons/youtube.svg" alt="YouTube link pending"></span></li>
             <li><span class="profile pending" title="Personal Instagram link pending"><img src="assets/icons/instagram.svg" alt="Personal Instagram link pending"></span></li>
@@ -132,12 +140,12 @@
         <div class="projects">
           <article class="project">
             <h3>Plant-Based Universities Köln</h3>
-            <p>I help build relationships with student representatives and catering teams. We want canteens to serve fully plant-based food, and we have an official partnership with the Kölner Studierendenwerk.</p>
+            <p>We want fully plant-based university canteens. I work with student representatives and catering teams to get there.</p>
             <a href="https://fburgerdev.github.io/website-pbu-cologne/">Visit PBU Köln</a>
           </article>
           <article class="project">
             <h3>Animal Welfare Hub</h3>
-            <p>I’m exploring how people in Cologne who want to make animal advocacy a big part of their working lives could spend more time working alongside one another. We’ve started with conversations and a group for interested people.</p>
+            <p>I’m seeing if we can create a place in Cologne for animal advocates to work together.</p>
           </article>
         </div>
       </section>
@@ -148,11 +156,11 @@
           <li class="entry">
             <time datetime="2026-12-04">4 December 2026</time>
             <article>
-              <h3>A tasting for university catering teams in Münster</h3>
-              <p>With PBU, I helped organise a tasting of eleven plant-based protein products in five dishes for catering teams from across North Rhine-Westphalia.</p>
+              <h3>University kitchens test plant proteins in Münster</h3>
+              <p>I helped bring catering teams from across NRW together to try eleven products in five dishes.</p>
               <details>
                 <summary>What we learned</summary>
-                <p>We cooked the products the way a large kitchen would. One thing I took away was how much the usual suppliers matter. A product can work well in a dish and still be hard for a kitchen to put on the menu.</p>
+                <p>A product can taste great and still be hard to serve if the kitchen’s usual suppliers don’t stock it.</p>
                 <p><a href="https://fburgerdev.github.io/website-pbu-cologne/neuigkeiten/2026/11/10/verkostung-studierendenwerke-nrw/">Read the PBU tasting report</a></p>
               </details>
             </article>
@@ -160,11 +168,11 @@
           <li class="entry">
             <time datetime="2026-10-27">27 October 2026</time>
             <article>
-              <h3>PBU Köln and the Kölner Studierendenwerk become partners</h3>
-              <p>After a year of building the relationship, the student group and the organisation that runs Cologne’s university canteens began an official partnership. I was one of the people working on it from PBU’s side.</p>
+              <h3>Official partnership with the Kölner Studierendenwerk</h3>
+              <p>I helped build the relationship with the organisation that runs Cologne’s university canteens.</p>
               <details>
                 <summary>What PBU brings to the partnership</summary>
-                <p>We bring a student perspective and connect the Studierendenwerk with people and initiatives working on plant-based catering.</p>
+                <p>We bring student perspectives and connect the Studierendenwerk with people who can help its kitchens.</p>
                 <p><a href="https://fburgerdev.github.io/website-pbu-cologne/neuigkeiten/2026/10/27/kooperation-koelner-studierendenwerk/">Read the PBU partnership announcement</a></p>
               </details>
             </article>
@@ -172,15 +180,15 @@
           <li class="entry">
             <time datetime="2026-07-16">16 July 2026</time>
             <article>
-              <h3>We make the case for plant-based university canteens</h3>
-              <p>As part of PBU Köln, I helped make the case to members of the Kölner Studierendenwerk’s supervisory board. We shared examples of what other university catering teams had already done.</p>
+              <h3>Making the case to supervisory board members</h3>
+              <p>We showed members of the Studierendenwerk’s board what other university kitchens had achieved with plant-based food.</p>
             </article>
           </li>
           <li class="entry">
             <time datetime="2025-10">October 2025</time>
             <article>
               <h3>PBU Köln gets started</h3>
-              <p>A small group of us started the Cologne chapter of Plant-Based Universities. We ran a training session and began speaking with the Kölner Studierendenwerk.</p>
+              <p>We started the Cologne chapter and opened talks with the Studierendenwerk.</p>
             </article>
           </li>
         </ol>
